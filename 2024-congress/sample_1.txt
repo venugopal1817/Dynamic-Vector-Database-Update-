@@ -1,0 +1,100 @@
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec iaculis elit nec ante eleifend, eget cursus tortor auctor. Integer at ultrices lorem, eget bibendum turpis. Praesent lacus sapien, ullamcorper gravida suscipit eu, pharetra et eros. Integer interdum dictum volutpat. Nulla pellentesque ante vitae sapien luctus ornare. Ut a risus quis diam rhoncus rhoncus. Integer tortor lorem, vulputate non tempus eu, suscipit id tellus. In laoreet sollicitudin quam, et condimentum justo ultrices eget. Pellentesque hendrerit suscipit diam ac porttitor. Aenean dictum id magna vel venenatis. In rhoncus tempus libero, sed consectetur nibh ultrices nec.
+Aenean pulvinar euismod ligula at lacinia. Ut consectetur dui ipsum, a rhoncus lacus gravida vitae. In mollis tortor in libero lobortis molestie. Integer tempor justo ligula, eu euismod lectus fringilla eu. Proin vestibulum sodales tristique. Pellentesque pretium, nibh et aliquet scelerisque, felis nulla lobortis tellus, at tristique libero ipsum a leo. Nulla mauris turpis, feugiat eu lacus eu, eleifend malesuada lorem. Praesent quis justo ligula. Cras quam risus, ultricies at odio accumsan, maximus eleifend justo. Sed sed convallis elit. In finibus congue mauris at venenatis. Praesent pellentesque lacus eros, nec auctor neque semper eget. Sed vehicula ornare efficitur. Donec magna felis, ullamcorper et euismod eget, facilisis sed nibh.
+
+ 
+1	2	3	4
+5	6	7	8
+9	10	11	12
+
+Vestibulum fermentum augue a lacus mattis condimentum. Sed ligula lacus, faucibus non suscipit sed, volutpat id nisl. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam et facilisis nibh, sagittis vulputate magna. Morbi iaculis placerat mauris eu sollicitudin. Nam ac varius sem, sit amet dictum tortor. Etiam finibus metus lacus. Ut tincidunt, lacus vel rhoncus viverra, enim purus sollicitudin lacus, id vulputate ante felis ut ante. Integer non purus feugiat, blandit lorem ut, elementum lectus. Sed condimentum accumsan arcu vel vehicula.
+In aliquam iaculis rutrum. Donec vulputate eget eros a aliquet. Morbi ultrices interdum mi eget aliquam. Donec interdum faucibus neque. Suspendisse varius tellus ipsum, in commodo sapien faucibus a. Aliquam vel massa nisi. Duis sed dignissim augue. Ut eget pellentesque nisl. Donec sed turpis fermentum, commodo massa sed, consequat dolor.
+Nulla id nulla posuere, pharetra metus tincidunt, porta tellus. Suspendisse a ornare mauris. Phasellus sed ultricies nisi. Aliquam aliquam, diam vitae venenatis auctor, felis enim volutpat nisl, sit amet ullamcorper lacus neque ut enim. Quisque dolor orci, porttitor ac augue id, suscipit congue eros. Morbi ut erat arcu. Mauris accumsan mauris sed erat vehicula volutpat. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Aenean eget vulputate mauris. Pellentesque convallis risus libero, ut scelerisque nisi consectetur id. Donec tempor purus nisi, ut pharetra neque varius nec. Donec at aliquam purus. Quisque porttitor convallis justo vel auctor. Nam imperdiet vestibulum purus consequat pretium. Quisque euismod purus leo, eu malesuada velit rutrum in. Pellentesque auctor, urna id volutpat hendrerit, ante quam dictum ex, sed auctor dolor nibh et felis.
+Mauris vehicula imperdiet felis eleifend lacinia. Aenean ullamcorper aliquet ex eget ullamcorper. Vestibulum hendrerit, elit auctor commodo tincidunt, tellus velit blandit neque, ut luctus lacus orci pulvinar justo. In magna ex, tempor sed nibh a, tempus iaculis dolor. Morbi fringilla ligula ut erat lacinia elementum. Pellentesque malesuada blandit sapien, at egestas ipsum euismod a. Nullam consequat scelerisque ligula, eget tincidunt tortor malesuada ut. Etiam iaculis consectetur feugiat. Mauris leo mauris, accumsan ut dui sit amet, viverra bibendum mauris. Nam tincidunt augue nec eleifend feugiat. Nam a vulputate urna. Praesent ornare sem dapibus, ultrices risus quis, pharetra magna. Integer sed placerat lectus. Morbi porttitor feugiat egestas. Cras vitae eros ut odio laoreet facilisis. Duis elementum pharetra est a aliquet.
+Pellentesque ut risus non turpis vestibulum mollis at a leo. Fusce id lacus tincidunt, dapibus magna vel, ullamcorper lorem. Donec sed purus eu augue dapibus condimentum eu quis velit. Etiam id congue purus. Ut dapibus, nisi non ornare convallis, ipsum nisl pretium dolor, vitae pretium magna massa id quam. Ut ut suscipit lectus, sit amet blandit nunc. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vitae tellus vel sapien ultricies sodales. Nunc sodales quam libero, id interdum sapien facilisis mattis. In hac habitasse platea dictumst.
+In euismod magna vitae metus tempus tristique. Integer mattis molestie mauris, eget dictum velit. Nulla et posuere velit, vitae molestie urna. Nulla auctor, mi quis iaculis dignissim, odio nisi mollis eros, at fringilla mauris massa vitae turpis. Nulla gravida leo et urna maximus, vitae lobortis lacus condimentum. Aliquam ut dapibus neque. Nullam turpis nunc, pulvinar in nunc ut, consequat iaculis turpis. Pellentesque ut risus non turpis vestibulum mollis at a leo. Fusce id lacus tincidunt, dapibus magna vel, ullamcorper lorem. Donec sed purus eu augue dapibus condimentum eu quis velit. Etiam id congue purus. Ut dapibus, nisi non ornare convallis, ipsum nisl pretium dolor, vitae pretium magna massa id quam. Ut ut suscipit lectus, sit amet blandit nunc. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vitae tellus vel sapien ultricies sodales. Nunc sodales quam libero, id interdum sapien facilisis mattis. In hac habitasse platea dictumst.
+
+Aliquam mi ex, dignissim a augue sed, posuere dictum massa. Cras et purus dictum, cursus massa eu, vehicula est. Ut vestibulum quis arcu vitae porta. Nullam pretium dolor metus, ut facilisis tortor suscipit eu. Phasellus non mauris nec diam semper suscipit non et mi. Ut quis sollicitudin ipsum, a molestie sapien. Maecenas sed ipsum vel lorem pharetra mollis sed sed leo. Praesent non elit vehicula, interdum nisl sit amet, fermentum erat. Morbi ut tincidunt purus. Duis vitae est semper, fringilla eros eget, feugiat lorem. Nunc ligula nulla, posuere quis tortor sit amet, bibendum varius risus. Proin ac cursus lacus. Donec molestie sapien velit, in pharetra sem vehicula ac. In dictum, erat nec faucibus dignissim, eros ex egestas est, sed posuere purus orci vitae nisl.
+Mauris vehicula imperdiet felis eleifend lacinia. Aenean ullamcorper aliquet ex eget ullamcorper. Vestibulum hendrerit, elit auctor commodo tincidunt, tellus velit blandit neque, ut luctus lacus orci pulvinar justo. In magna ex, tempor sed nibh a, tempus iaculis dolor. Morbi fringilla ligula ut erat lacinia elementum. Pellentesque malesuada blandit sapien, at egestas ipsum euismod a. Nullam consequat scelerisque ligula, eget tincidunt tortor malesuada ut. Etiam iaculis consectetur feugiat. Mauris leo mauris, accumsan ut dui sit amet, viverra bibendum mauris. Nam tincidunt augue nec eleifend feugiat. Nam a vulputate urna. Praesent ornare sem dapibus, ultrices risus quis, pharetra magna. Integer sed placerat lectus. Morbi porttitor feugiat egestas. Cras vitae eros ut odio laoreet facilisis. Duis elementum pharetra est a aliquet.
+
+
+
+
+ 
+
+
+
+Now actually what I'm saying is we have two folders 2024 and 2025 right so I want to see if there is any files changed in the 2025 data then those files needs to update in the vector database and this is the test one what I'm checking
+
+
+Also, so far whatever we did using a single file for a 2024 folder, this is absolutely fine. But now let's implement for multiple files, not only for the single file, embedding 2024 files, and then we will pass 2025 folder like to see whether if the files are changing, then the VectorDB needs to update or delete or do whatever the required things.
+
+please let me know the plan first if you undrstood or not properly
+
+So my target is to see if we are able to update the changed files into, let's say like if I am having the VectorDB that was having embedded chunks already, so I am getting the files on the daily basis, so the required vector database, whether it is updating or not, whether we should update or not, is the main target in the real-world scenario.
+
+How it works step-by-step for your use case
+1.	Data ingestion (what we did for 2024 and 2025):
+o	Extract text → chunk → embed → store in vector DB.
+o	Maintain chunk/file hashes to only update changed/new data.
+2.	User query:
+o	You type: "What were the main topics discussed in the 2025 congress?"
+3.	Retrieval:
+o	Vector DB finds top-k chunks most similar to the query (semantic search).
+o	Example: 3-5 chunks from multiple 2024/2025 documents.
+4.	LLM generation:
+o	LLM reads these chunks and generates a natural language summary or answer.
+o	Example: "The 2025 congress focused on AI governance, renewable energy, and digital health initiatives."
+5.	Optional sources:
+o	You can return which chunks/documents contributed to the answer for transparency.
+What RAG does in this scenario
+You have:
+•	A vector DB containing all chunks from 2024 and 2025 documents.
+•	Each chunk is semantically embedded using HuggingFace or OpenAI embeddings.
+•	When you want to ask a question, instead of scanning all raw documents, RAG:
+1.	Retrieves only the relevant chunks from the vector DB (fast, scalable).
+2.	Feeds those chunks to an LLM which generates a coherent answer based on those chunks.
+3.	Optionally, it can return the source documents or chunks for transparency.
+
+
+from langchain.chains import RetrievalQA
+from langchain.chat_models import ChatOpenAI
+
+# Use ChatOpenAI for generating answers
+llm = ChatOpenAI(model_name="gpt-4o-mini", temperature=0)
+
+qa = RetrievalQA.from_chain_type(
+    llm=llm,
+    chain_type="stuff",
+    retriever=vectordb.as_retriever(search_kwargs={"k":3}),
+    return_source_documents=True
+)
+
+query = "What were the main topics discussed in the 2025 congress?"
+result = qa.run(query)
+print(result)
+
+file_entry = registry.setdefault(test_file, {})
+file_entry.setdefault("chunks", {})
+
+chunks_to_upsert = []
+
+for idx, doc in enumerate(docs):
+    c_hash = chunk_hash(doc.page_content)
+    chunk_id = f"{test_file}::chunk_{idx}"
+
+    # Only add if chunk is new or changed
+    if chunk_id in file_entry["chunks"] and file_entry["chunks"][chunk_id] == c_hash:
+        continue
+    file_entry["chunks"][chunk_id] = c_hash
+    chunks_to_upsert.append({
+        "id": chunk_id,
+        "text": doc.page_content,
+        "metadata": {
+            "file": test_file,
+            "chunk_index": idx
+        }
+    })
+
+print(f"Chunks to upsert for {test_file}: {len(chunks_to_upsert)}")
+
+
